@@ -2,7 +2,7 @@
   <img width=256px src="https://raw.githubusercontent.com/fss-fmi/fmi-codes/main/docs/images/fmi-codes-logo.png" />
   <h2 align="center">FMI{Codes}</h2>
   <p align="center">
-    Organized with 💖 by [FSS of FMI](https://github.com/fss-fmi)
+    Organized with 💖 by <a href="https://github.com/fss-fmi">FSS of FMI</a>
   </p>
 </p>
 
